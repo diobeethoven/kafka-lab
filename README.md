@@ -153,7 +153,7 @@ sudo systemctl stop orders-consumer@2 orders-consumer@3
 | --- | --- |
 | A: request padat | Jalankan `bash ~/vm2-kafka/pantau-lag.sh` di VM2 dan `bash ~/vm1-app/uji-beban.sh` di VM1. Ulangi setelah menyalakan consumer 2 dan 3. |
 | B: firewall | Di PowerShell Windows, jalankan `Test-NetConnection 192.168.56.12 -Port 9092` dan `Test-NetConnection 192.168.56.11 -Port 8000`. |
-| C: trafik Kafka | Di VM2, jalankan `sudo tcpdump -i ens37 -nn -A port 9092`, lalu kirim satu pesanan dari VM1. |
+| C: trafik Kafka | Di VM2, jalankan `sudo tcpdump -i ens37 -nn -A port 9092`, lalu kirim satu pesanan dari VM1. Atau di Windows, rekam adapter VMnet1 dengan Wireshark dan pakai filter `kafka`. |
 | D: jaringan lambat | Di VM1, jalankan `sudo tc qdisc add dev ens37 root netem delay 100ms loss 1%`, ulangi Uji A, lalu hapus dengan `sudo tc qdisc del dev ens37 root`. |
 | E: Kafka mati | Di VM2, jalankan `sudo systemctl stop kafka`, kirim satu pesanan, lalu nyalakan lagi dengan `sudo systemctl start kafka`. |
 
@@ -184,7 +184,11 @@ Dari Windows, port 9092 tertutup dan port 8000 terbuka.
 
 ### Uji C: trafik Kafka
 
-Isi pesanan terbaca langsung di hasil `tcpdump`, karena koneksi ini tidak memakai TLS. Cuplikannya ada di [hasil/uji-c-trafik.txt](hasil/uji-c-trafik.txt).
+Isi pesanan terbaca langsung di Wireshark dan `tcpdump`, karena koneksi ini tidak memakai TLS. Paket 22 adalah `Produce` dari VM1 ke VM2, dan isi pesanannya terlihat di panel kanan bawah.
+
+![Paket Kafka Produce di Wireshark dengan isi pesanan yang terbaca](docs/screenshot/07-uji-c-wireshark.png)
+
+Rekaman yang bisa dibuka di Wireshark: [hasil/uji-c-kafka.pcap](hasil/uji-c-kafka.pcap). Cuplikan `tcpdump`: [hasil/uji-c-trafik.txt](hasil/uji-c-trafik.txt).
 
 ### Uji D: jaringan lambat
 
