@@ -211,7 +211,7 @@ Jaringan kedua VM:
 
 Kafka di VM2:
 
-![Service Kafka, topic orders, dan firewall VM2](docs/screenshot/02-kafka-vm2.png)
+![Service Kafka, topic orders, dan port yang terbuka di VM2](docs/screenshot/02-kafka-vm2.png)
 
 Aplikasi di VM1:
 
