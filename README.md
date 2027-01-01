@@ -34,7 +34,7 @@ Ulangi Uji A dengan `bash vm1-app/uji-beban.sh` di VM1 dan `bash vm2-kafka/panta
 
 ![Uji A dengan 3 consumer](docs/screenshot/04-uji-a-lag.png)
 
-Screenshot lain ada di `docs/screenshot/`.
+Screenshot lain ada di `docs/screenshot/`. Semua perintah langkah demi langkah ada di [docs/perintah.md](docs/perintah.md), dan versi gambarnya di `docs/kode/`.
 
 ## Batasan
 
