@@ -1,4 +1,4 @@
-# kafka-lab
+# Implementasi Integrasi Apache Kafka di Ubuntu
 
 PoC Kafka di dua VM Ubuntu Server 24.04 (VMware Workstation). API menerima pesanan dan mengirimnya ke topic `orders`. Consumer menyimpannya ke PostgreSQL. Dengan 3 consumer, antrean 2.400 pesanan habis dalam 18,5 detik. Dengan 1 consumer, 54,2 detik.
 
@@ -17,7 +17,7 @@ Adapter pertama memakai NAT. Adapter kedua memakai Host-only (VMnet1, `192.168.5
 
 Setelah firewall aktif, SSH hanya bisa lewat IP Host-only.
 
-## Hasil uji (1 Januari 2027)
+## Hasil uji
 
 VM masing-masing 2 CPU dan RAM 2 GB. Data mentah ada di `hasil/`.
 
