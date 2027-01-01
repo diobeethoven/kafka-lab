@@ -1,0 +1,8 @@
+Kafka dihentikan:
+inactive
+{"detail":"Kafka tidak tersedia"}
+HTTP 503 dalam 10.027411 detik
+Kafka dinyalakan lagi:
+active
+{"order_id":"06f1ef94-22e8-44dc-ac48-ef48c8761780","partition":1,"offset":2382}
+HTTP 202 dalam 0.045154 detik

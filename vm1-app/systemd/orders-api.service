@@ -1,0 +1,14 @@
+[Unit]
+Description=Orders API (producer)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__HOME__/kafka-poc
+ExecStart=__HOME__/kafka-poc/.venv/bin/uvicorn api:app --host 0.0.0.0 --port 8000 --no-access-log
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

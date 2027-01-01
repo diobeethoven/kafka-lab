@@ -1,0 +1,5 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                     HOST            CLIENT-ID
+svc-a           orders          0          1570            1570            0               consumer-1-8ec95885-cfbf-4b10-952f-9e1d81c50e3e /192.168.56.11  consumer-1
+svc-a           orders          2          1621            1621            0               consumer-3-4362ef8d-b5fd-47a0-8387-9cdfe4eb4ccc /192.168.56.11  consumer-3
+svc-a           orders          1          1610            1610            0               consumer-2-134a206b-903f-4075-b374-97a248eb72a3 /192.168.56.11  consumer-2

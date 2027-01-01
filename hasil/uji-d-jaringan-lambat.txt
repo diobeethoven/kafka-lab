@@ -1,0 +1,13 @@
+qdisc netem 8001: root refcnt 2 limit 1000 delay 100ms loss 1%
+Time taken for tests:   12.304 seconds
+Complete requests:      2400
+Failed requests:        0
+Requests per second:    195.06 [#/sec] (mean)
+  95%    270
+Pesanan tersimpan: 2400
+Waktu antrean habis (detik): 21.4
+consumer-1: 778
+consumer-2: 771
+consumer-3: 851
+qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+rtt min/avg/max/mdev = 0.673/0.727/0.819/0.065 ms

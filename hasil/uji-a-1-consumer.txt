@@ -1,0 +1,9 @@
+Time taken for tests:   3.563 seconds
+Complete requests:      2400
+Failed requests:        0
+Requests per second:    673.53 [#/sec] (mean)
+  95%     99
+Pesanan tersimpan: 2400
+Waktu antrean habis (detik): 54.2
+consumer-1: 2400
+LAG tertinggi yang terlihat: 2249

@@ -1,0 +1,17 @@
+[Unit]
+Description=Apache Kafka (KRaft)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=kafka
+Group=kafka
+Environment="KAFKA_HEAP_OPTS=-Xms512m -Xmx1g"
+ExecStart=/opt/kafka/bin/kafka-server-start.sh /opt/kafka/config/poc.properties
+ExecStop=/opt/kafka/bin/kafka-server-stop.sh
+SuccessExitStatus=143
+Restart=on-failure
+LimitNOFILE=100000
+
+[Install]
+WantedBy=multi-user.target

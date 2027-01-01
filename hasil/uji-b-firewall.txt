@@ -1,0 +1,2 @@
+Test-NetConnection 192.168.56.12 -Port 9092 : TcpTestSucceeded = False
+Test-NetConnection 192.168.56.11 -Port 8000 : TcpTestSucceeded = True
