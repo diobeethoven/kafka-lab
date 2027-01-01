@@ -1,6 +1,6 @@
 # Perintah dan kode
 
-Teks yang bisa disalin dari setiap gambar kode di dokumen. Ganti `usr1` dan `usr2` kalau username Anda berbeda.
+Perintah lengkap untuk setiap langkah di dokumen. Screenshot terminalnya ada di `docs/terminal/`. Untuk langkah yang memakai `sudo`, screenshot menampilkan catatan perintah yang sudah dijalankan (`journalctl -t sudo`) dan hasilnya. Ganti `usr1` dan `usr2` kalau username Anda berbeda.
 
 ## Persiapan: IP statis VM1 (di VM2 pakai 192.168.56.12/24)
 

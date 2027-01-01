@@ -63,7 +63,7 @@ flowchart LR
 | `hasil/` | Output mentah tiap uji |
 | `docs/perintah.md` | Semua perintah manual, langkah demi langkah |
 | `docs/screenshot/` | Screenshot hasil |
-| `docs/kode/` | Gambar perintah dan kode |
+| `docs/terminal/` | Screenshot terminal tiap langkah, termasuk isi file konfigurasi |
 
 ## Cara instalasi
 
